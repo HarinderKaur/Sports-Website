@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProPlay Sports</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-container">
+        <h1>ProPlay Sports</h1>
+        <nav>
+          <button class="menu-toggle" aria-label="Toggle Menu">&#9776;</button>
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#sports">Sports</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container">
+        <h2>Where Passion Meets Performance</h2>
+        <p>Your one-stop hub for all things sports.</p>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="container">
+        <h3>About Us</h3>
+        <p>
+          ProPlay Sports is a platform dedicated to connecting athletes, fans,
+          and sports enthusiasts through content, events, and community
+          engagement.
+        </p>
+      </div>
+    </section>
+
+    <section id="sports" class="sports">
+      <div class="container">
+        <h3>Featured Sports</h3>
+        <div class="cards">
+          <div class="card">
+            <img src="Images/football.jpg" alt="Football" />
+            <h4>Football</h4>
+          </div>
+          <div class="card">
+            <img src="Images/basketball.jpg" alt="Basketball" />
+            <h4>Basketball</h4>
+          </div>
+          <div class="card">
+            <img src="Images/tennis.jpg" alt="Tennis" />
+            <h4>Tennis</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="container">
+        <h3>Contact Us</h3>
+        <form>
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea placeholder="Your Message" rows="5" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>&copy; 2025 ProPlay Sports. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+      toggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+      });
+    </script>
+  </body>
+</html>
